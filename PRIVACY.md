@@ -1,7 +1,32 @@
-Privacy Policy for DuoSub
-Last updated: December 27, 2025
-1. Information Collection DuoSub collects the user-provided API Key and UI theme preferences. These are stored locally on the user's device using chrome.storage.local.
-2. Use of Information The API Key is used solely to authenticate and process subtitle translations via the user's own Google Apps Script. We do not transmit this key to any third party except the Google-hosted script URL provided by the user.
-3. Data Storage All data is stored locally in the browser. We do not have access to your personal files, translation history, or identity.
-4. Changes to This Policy We may update our Privacy Policy from time to time.
-Contact: duosubmail@gmail.com
+# DuoSub Privacy Policy
+
+Last updated: December 29, 2026. Applies to version 2.1.1 and later of the DuoSub extension.
+
+DuoSub has no analytics, no ads and no accounts.
+
+## What is sent when you translate
+
+Only the text of subtitle lines or the words you look up, with language codes, and only to the service you chose:
+
+- **Built into Chrome:** nothing is sent. Chrome translates on your computer and downloads a language pack once.
+- **Personal API key (Google, free):** to your own Google Apps Script.
+- **Shared server:** to Google Apps Scripts run by the DuoSub developer. DuoSub asks for your consent first. The list of server addresses is loaded from GitHub.
+- **Google Cloud** or **DeepL:** to that service, with your API key.
+
+Each service handles the text under its own terms. File names and videos are never sent. The data is used only for translation; it is not sold or used for anything else.
+
+## What is stored in this browser
+
+Settings, API keys, opened subtitle files, their translations and your saved words. **Delete all data** under **More options** erases all of it. Removing the extension does the same.
+
+## Limited use
+
+DuoSub uses data in line with the Chrome Web Store User Data Policy, including the Limited Use requirements.
+
+## Changes
+
+If the policy changes, the new text and date appear on this page.
+
+## Contact
+
+Email duosubmail@gmail.com or use the Support tab of DuoSub in the Chrome Web Store.
