@@ -1,32 +1,42 @@
-# DuoSub Privacy Policy
+# Privacy Policy for DuoLines
 
-Last updated: December 29, 2026. Applies to version 2.1.1 and later of the DuoSub extension.
+**Last updated:** December 30, 2026
 
-DuoSub has no analytics, no ads and no accounts.
+DuoLines has no analytics, no ads and no accounts. It does not record which sites you visit.
+
+## When DuoLines works on a page
+
+Only when you click the extension or use its menu or keyboard shortcuts. If you turn on "Icon next to selected text" or "Always translate" for a site, Chrome first asks for your permission. You can turn this off at any time.
 
 ## What is sent when you translate
 
-Only the text of subtitle lines or the words you look up, with language codes, and only to the service you chose:
+Only the text to translate and the language codes, and only to the service you use:
 
-- **Built into Chrome:** nothing is sent. Chrome translates on your computer and downloads a language pack once.
-- **Personal API key (Google, free):** to your own Google Apps Script.
-- **Shared server:** to Google Apps Scripts run by the DuoSub developer. DuoSub asks for your consent first. The list of server addresses is loaded from GitHub.
-- **Google Cloud** or **DeepL:** to that service, with your API key.
+- **Built into Chrome:** nothing is sent. Chrome translates on your computer.
+- **Free online:** Google Translate, Google Apps Scripts run by the DuoLines developer or, if they do not answer, MyMemory (translated.net). DuoLines asks for your consent first. The list of script addresses is loaded from GitHub.
+- **Personal API key (Google Apps Script):** your own script.
+- **Google Cloud or DeepL:** that service, together with your API key.
 
-Each service handles the text under its own terms. File names and videos are never sent. The data is used only for translation; it is not sold or used for anything else.
+**Listening:** a voice installed on your computer sends nothing. If you choose the Google online voice, the text being read is sent to Google Translate.
 
-## What is stored in this browser
+Page addresses and file names are not sent. Each service handles the text under its own terms.
 
-Settings, API keys, opened subtitle files, their translations and your saved words. **Delete all data** under **More options** erases all of it. Removing the extension does the same.
+## What is stored on your device
 
-## Limited use
+Settings, API keys, the texts you open in the reader with their translations and addresses, your saved words and your learning progress. "Delete all data" in the reader or removing the extension erases them.
 
-DuoSub uses data in line with the Chrome Web Store User Data Policy, including the Limited Use requirements.
+Translations of web pages are kept in memory until the browser is closed.
 
-## Changes
+The Journal shows which service received a request, the number of phrases and characters, and the result. It contains no texts, page addresses or keys, and is erased when the browser is closed.
 
-If the policy changes, the new text and date appear on this page.
+## Microphone
+
+Used only in the "Aloud" practice after you press "Record". The recording stays in the open window. It is not sent or kept.
+
+## Use of data
+
+Data is used only for translation, reading aloud and learning. It is not sold, not used for advertising and not used to determine creditworthiness. The use of data complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.
 
 ## Contact
 
-Email duosubmail@gmail.com or use the Support tab of DuoSub in the Chrome Web Store.
+duolinesmail@gmail.com
